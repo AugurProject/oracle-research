@@ -41,7 +41,7 @@ If you want to fiddle around with the parameters you can do so at [ipfs://bafybe
 
 [Eth Escalation Games](/Eth%20Escalation%20Games.md)
 
-[Zoltar Forks Should Not Cancel Escalation Games](/Zoltar%20Forks%20Should%20Not%20Cancel%20Escalation%20Games)
+[Zoltar Forks Should Not Cancel Escalation Games](/Zoltar%20Forks%20Should%20Not%20Cancel%20Escalation%20Games.md)
 
 ## Fees
 [Feeless Oracle - Collateralized Debt Positions](/Feeless%20Oracle.md)
