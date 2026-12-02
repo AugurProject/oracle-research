@@ -10,13 +10,13 @@ Combining **formal verification** with **succinct cryptographic proofs** could m
 
 A possible implementation would combine three components:
 
-1. **Specify and prove the behavior with [EquiVM](https://github.com/argotorg/EquiVM) and Lean.**  
+1. **Specify and prove the behavior with [EquiVM](https://github.com/argotorg/EquiVM) and Lean**  
    Describe the contract’s behavior using EquiVM’s Stele specification language and prove that its EVM bytecode implements that specification. Then prove that the specification satisfies the required behavioral properties. Together, these proofs establish that the exact bytecode meets the requirements under explicitly stated assumptions.
 
-2. **Generate a compact cryptographic proof using an approach such as [zkPi](https://eprint.iacr.org/2024/267.pdf).**  
+2. **Generate a compact cryptographic proof using an approach such as [zkPi](https://eprint.iacr.org/2024/267.pdf)**  
    zkPi provides a possible building block for proving that a Lean theorem has a valid proof. This would let an onchain verifier check a small cryptographic certificate without processing the full formal proof. The useful features here are compactness and efficient verification; the underlying formal proof can remain public.
 
-3. **Verify and use the guarantee on Ethereum.**  
+3. **Verify and use the guarantee on Ethereum**  
    A verifier contract checks the cryptographic proof and confirms that it applies to the required specification and the target contract’s deployed bytecode. A protocol can then make this verification a condition for accepting that contract.
 
 Connecting these components would require additional engineering. Any relevant assumptions about contract state, upgrades, or external dependencies must also be proved or checked onchain, so that the guarantee applies when the protocol relies on it.
