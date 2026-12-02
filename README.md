@@ -53,3 +53,6 @@ If you want to fiddle around with the parameters you can do so at [ipfs://bafybe
 
 ## Large Language Model Oracles
 [Large Language Model Oracle With Data Provenance](/LLMProvenanceOracle.md)
+
+## Misc
+[Opening Protocols to Any Contract That Meets Their Requirementse](/Opening%20Protocols%20to%20Any%20Contract%20That%20Meets%20Their%20Requirements.md)
